@@ -1,0 +1,31 @@
+{
+  "projectName": "pulth-future",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "envVarValues": {
+    "VITE_CLERK_PUBLISHABLE_KEY": "pk_test_cHJvLWJvYS0yMy5jbGVyay5hY2NvdW50cy5kZXYk"
+  },
+  "git": true,
+  "install": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "nitro",
+    "clerk",
+    "drizzle",
+    "shadcn",
+    "t3env",
+    "posthog",
+    "tanstack-query"
+  ]
+}
